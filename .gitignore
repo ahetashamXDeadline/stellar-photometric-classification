@@ -1,0 +1,23 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.conda/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local dataset files
+data/
+*.csv
+
+# OS metadata
+.DS_Store
+Thumbs.db
